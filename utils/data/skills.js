@@ -19,6 +19,8 @@ export const skillsData = [
   'Prisma',
   'Firebase',
   'Better-auth',
+  'Strapi',
+  'Payload-CMS',
   'Git',
   'Deno',
   'Bun',

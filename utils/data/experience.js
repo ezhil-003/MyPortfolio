@@ -11,5 +11,11 @@ export const experiences = [
     company: "Galaxy Technology Services Pvt Ltd.",
     duration: "(June 2024 - Oct 2025)"
   },
+  {
+    id: 3,
+    title: "Software Developer",
+    company: "Yes Media Digital",
+    duration: "(April 2026 - Present)"
+  }
 ]
 

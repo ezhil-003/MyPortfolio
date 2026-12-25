@@ -84,6 +84,9 @@ import playwright from '/public/svg/skills/playwright.svg';
 import reactquery from '/public/svg/skills/react-query.svg';
 import betterauth from '/public/svg/skills/better-auth.svg';
 import tanstack from '/public/svg/skills/tanstack.svg';
+import effect from '/public/svg/skills/effect.svg';
+import cloudflare from '/public/svg/skills/clooudflare.svg';
+import payloadcms from '/public/svg/skills/payloadcms.svg'
 
 
 export const skillsImage = (skill) => {
@@ -261,6 +264,12 @@ export const skillsImage = (skill) => {
       return betterauth;
     case 'tanstack':
       return tanstack;
+    case 'payload cms':
+      return payloadcms;
+    case 'effect':
+      return effect;
+    case 'cloudflare':
+      return cloudflare;
     default:
       break;
   }

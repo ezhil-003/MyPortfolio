@@ -5,6 +5,7 @@ export const skillsData = [
   'Typescript',
   'React',
   'Next JS',
+  'Astro',
   'React Query',
   'TRPC',
   'T3 Stack',

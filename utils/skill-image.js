@@ -86,7 +86,17 @@ import betterauth from '/public/svg/skills/better-auth.svg';
 import tanstack from '/public/svg/skills/tanstack.svg';
 import effect from '/public/svg/skills/effect.svg';
 import cloudflare from '/public/svg/skills/cloudflare.svg';
-import payloadcms from '/public/svg/skills/payloadcms.svg'
+import payloadcms from '/public/svg/skills/payloadcms.svg';
+import elysia from '/public/svg/skills/elysia.svg';
+import astro from '/public/svg/skills/astro.svg';
+import express from '/public/svg/skills/express.svg';
+import turborepo from '/public/svg/skills/turborepo.svg';
+import mcp from '/public/svg/skills/mcp.svg';
+import cfworkers from '/public/svg/skills/cloudflareworkers.svg';
+
+
+
+
 
 
 export const skillsImage = (skill) => {
@@ -270,6 +280,18 @@ export const skillsImage = (skill) => {
       return effect;
     case 'cloudflare':
       return cloudflare;
+    case 'workers':
+      return cfworkers;
+    case 'elysia':
+      return elysia;
+    case 'astro':
+      return astro;
+    case 'mcp':
+      return mcp;
+    case 'turborepo':
+      return turborepo;
+    case 'express':
+      return express;
     default:
       break;
   }

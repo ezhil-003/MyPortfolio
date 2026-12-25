@@ -85,7 +85,7 @@ import reactquery from '/public/svg/skills/react-query.svg';
 import betterauth from '/public/svg/skills/better-auth.svg';
 import tanstack from '/public/svg/skills/tanstack.svg';
 import effect from '/public/svg/skills/effect.svg';
-import cloudflare from '/public/svg/skills/clooudflare.svg';
+import cloudflare from '/public/svg/skills/cloudflare.svg';
 import payloadcms from '/public/svg/skills/payloadcms.svg'
 
 

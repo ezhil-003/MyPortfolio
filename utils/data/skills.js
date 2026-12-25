@@ -21,16 +21,19 @@ export const skillsData = [
   'Firebase',
   'Better-auth',
   'Strapi',
-  'Payload-CMS',
+  'Payload CMS',
   'Git',
   'Deno',
   'Bun',
   'Hono',
+  'Elysia',
+  'Express',
   'Nginx',
   'Postman',
   'ViteJS',
   'Vitest',
   'PlayWright',
+  'MCP',
   'AWS',
   'Azure',
   'Docker',
@@ -38,9 +41,11 @@ export const skillsData = [
   'Python',
   'Django',
   'Figma',
-  'Canva'
+  'Canva',
   'Effect',
-  'Cloudflare'
+  'Cloudflare',
+  'Workers',
+  'Turborepo'
 ]
 
 // Choose your skills from below. Make sure it's in the same format and spelled correctly.

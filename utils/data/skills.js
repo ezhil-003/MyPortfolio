@@ -38,6 +38,8 @@ export const skillsData = [
   'Django',
   'Figma',
   'Canva'
+  'Effect',
+  'Cloudflare'
 ]
 
 // Choose your skills from below. Make sure it's in the same format and spelled correctly.
